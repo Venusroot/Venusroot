@@ -20,7 +20,7 @@ class Developer:
     nome = "Augusto Mota"
     status = "Em formação, aprendendo todos os dias"
     formacao = "Cursando Desenvolvimento de Software Multiplataforma @ Fatec"
-    estudando = ["Python", "SQL", "Java", "JavaScript", "PHP", "React", "TypeScript", "IA", "n8n"]
+    estudando = ["Python", "C#", "SQL", "Java", "JavaScript", "PHP", "React", "TypeScript", "IA"]
 
     def sobre(self):
         return [
