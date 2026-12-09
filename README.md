@@ -40,12 +40,12 @@ class Developer:
 
 ```json
 {
-  "linguagens": ["Python", "SQL", "JavaScript", "Java", "PHP", "TypeScript"],
+  "linguagens": ["Python", "C#", "SQL", "JavaScript", "Java", "PHP", "TypeScript"],
   "web": ["React", "HTML", "CSS", "Bootstrap"],
   "banco_de_dados": ["SQLServer"], ["MySQL"],
   "ferramentas": ["Git", "GitHub", "VS Code", "Visual Studio"],
   "status": "em formação",
-  "estudando": ["Python", "SQL", "Java", "JavaScript", "PHP", "React", "TypeScript", "IA", "n8n"]
+  "estudando": ["Python", "C#", "SQL", "Java", "JavaScript", "PHP", "React", "TypeScript", "IA", "n8n"]
 }
 ```
 
