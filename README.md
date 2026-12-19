@@ -45,7 +45,7 @@ class Developer:
   "banco_de_dados": ["SQLServer"], ["MySQL"],
   "ferramentas": ["Git", "GitHub", "VS Code", "Visual Studio"],
   "status": "em formação",
-  "estudando": ["Python", "C#", "SQL", "Java", "JavaScript", "PHP", "React", "TypeScript", "IA", "n8n"]
+  "estudando": ["Python", "C#", "SQL", "Java", "JavaScript", "PHP", "React", "TypeScript", "IA"]
 }
 ```
 
